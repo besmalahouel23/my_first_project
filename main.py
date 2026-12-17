@@ -1,0 +1,5 @@
+name = "Besma"
+goal = "AI Automation Specialist"
+
+print(f"My name is {name}")
+print(f"My goal is to become an {goal}")
