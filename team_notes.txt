@@ -1,0 +1,2 @@
+We are learning Git collaboration.
+This file was created remotely.
